@@ -9,6 +9,8 @@ reverse-chronological order below.
 
 ## [Unreleased]
 
+## [1.0.9] - 2026-12-30
+
 ### Security
 
 - Dependencies with published advisories are updated: the updater's zip reader,
