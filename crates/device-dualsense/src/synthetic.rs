@@ -75,7 +75,7 @@ impl Device for SyntheticDualSense {
                     break;
                 }
                 packet_idx = packet_idx.wrapping_add(1);
-                if packet_idx % 250 == 0 {
+                if packet_idx.is_multiple_of(250) {
                     let _ = tx
                         .send(ChannelInfo::Battery(BatteryState {
                             fraction: 0.66,

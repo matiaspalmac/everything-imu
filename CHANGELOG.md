@@ -9,6 +9,12 @@ reverse-chronological order below.
 
 ## [Unreleased]
 
+### Security
+
+- Dependencies with published advisories are updated: the updater's zip reader,
+  the bundled SQLite, the TLS stack, the D-Bus client on Linux, and the UI's
+  router and translation libraries.
+
 ## [1.0.8] - 2026-09-30
 
 ### Fixed

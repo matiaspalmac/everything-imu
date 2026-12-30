@@ -20,12 +20,10 @@ pub fn init_if_opted_in(enabled: bool) {
     };
     let guard = sentry::init((
         dsn,
-        sentry::ClientOptions {
-            release: sentry::release_name!(),
-            send_default_pii: false,
-            attach_stacktrace: true,
-            ..Default::default()
-        },
+        sentry::ClientOptions::new()
+            .maybe_release(sentry::release_name!())
+            .send_default_pii(false)
+            .attach_stacktrace(true),
     ));
     // Sentry's guard must outlive the process; leaking it is the
     // idiomatic "init once at boot" pattern from the SDK README.

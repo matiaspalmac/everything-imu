@@ -1,52 +1,37 @@
 version: 2
+# Version updates only: security updates ignore the schedule and these groups,
+# and still open on their own as soon as an advisory lands.
 updates:
   - package-ecosystem: cargo
     directory: "/"
     schedule:
-      interval: weekly
+      interval: monthly
     open-pull-requests-limit: 5
     groups:
-      tauri:
-        patterns:
-          - "tauri"
-          - "tauri-*"
-      tokio:
-        patterns:
-          - "tokio"
-          - "tokio-*"
-      serde:
-        patterns:
-          - "serde"
-          - "serde_*"
-      tracing:
-        patterns:
-          - "tracing"
-          - "tracing-*"
-      clap:
-        patterns:
-          - "clap"
-          - "clap_*"
+      cargo-minor-patch:
+        update-types:
+          - minor
+          - patch
 
   - package-ecosystem: npm
     directory: "/"
     schedule:
-      interval: weekly
+      interval: monthly
     open-pull-requests-limit: 5
     versioning-strategy: increase
     groups:
-      radix-ui:
-        patterns:
-          - "@radix-ui/*"
-      tauri-js:
-        patterns:
-          - "@tauri-apps/*"
-      react-three:
-        patterns:
-          - "@react-three/*"
-          - "three"
+      npm-minor-patch:
+        update-types:
+          - minor
+          - patch
 
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
-      interval: weekly
+      interval: monthly
     open-pull-requests-limit: 3
+    groups:
+      github-actions-minor-patch:
+        update-types:
+          - minor
+          - patch
