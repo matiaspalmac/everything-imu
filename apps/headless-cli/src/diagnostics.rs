@@ -28,7 +28,7 @@ pub async fn run_ds_raw() -> anyhow::Result<()> {
         let mut seen: u64 = 0;
         device_dualsense::diagnostics::stream_raw(|s| {
             seen += 1;
-            if seen % 25 != 0 {
+            if !seen.is_multiple_of(25) {
                 return;
             }
             let ts = s

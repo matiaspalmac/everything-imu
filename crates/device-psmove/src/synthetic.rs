@@ -87,7 +87,7 @@ impl Device for SyntheticPsMove {
                     break;
                 }
                 packet_idx = packet_idx.wrapping_add(1);
-                if packet_idx % 90 == 0 {
+                if packet_idx.is_multiple_of(90) {
                     let _ = tx
                         .send(ChannelInfo::Battery(BatteryState {
                             fraction: 0.55,
