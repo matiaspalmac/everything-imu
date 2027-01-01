@@ -122,6 +122,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "approx"
+version = "0.7.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "28ac12ddbd5e72509982e9f80db596a54bbf212bf464cfffd33a91c19f210c49"
+
+[[package]]
 name = "arc-swap"
 version = "1.9.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1188,7 +1194,7 @@ dependencies = [
 name = "device-hopx"
 version = "1.0.9"
 dependencies = [
- "approx",
+ "approx 0.7.2",
  "async-trait",
  "btleplug",
  "device-traits",
@@ -1244,7 +1250,7 @@ dependencies = [
 name = "device-steam-controller"
 version = "1.0.9"
 dependencies = [
- "approx",
+ "approx 0.7.2",
  "async-trait",
  "device-traits",
  "hidapi",
@@ -1257,7 +1263,7 @@ dependencies = [
 name = "device-steam-deck"
 version = "1.0.9"
 dependencies = [
- "approx",
+ "approx 0.7.2",
  "async-trait",
  "device-traits",
  "hidapi",
@@ -1270,7 +1276,7 @@ dependencies = [
 name = "device-tesla"
 version = "1.0.9"
 dependencies = [
- "approx",
+ "approx 0.7.2",
  "async-trait",
  "device-traits",
  "futures-util",
@@ -2689,7 +2695,7 @@ dependencies = [
 name = "imu-fusion"
 version = "1.0.9"
 dependencies = [
- "approx",
+ "approx 0.7.2",
  "imu-math",
  "nalgebra",
  "proptest",
@@ -2701,7 +2707,7 @@ dependencies = [
 name = "imu-math"
 version = "1.0.9"
 dependencies = [
- "approx",
+ "approx 0.7.2",
  "nalgebra",
  "proptest",
  "serde",
@@ -3296,7 +3302,7 @@ version = "0.34.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "df76ea0ff5c7e6b88689085804d6132ded0ddb9de5ca5b8aeb9eeadc0508a70a"
 dependencies = [
- "approx",
+ "approx 0.5.1",
  "glam 0.14.0",
  "glam 0.15.2",
  "glam 0.16.0",
@@ -5261,7 +5267,7 @@ version = "0.9.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c99284beb21666094ba2b75bbceda012e610f5479dfcc2d6e2426f53197ffd95"
 dependencies = [
- "approx",
+ "approx 0.5.1",
  "num-complex",
  "num-traits",
  "paste",
